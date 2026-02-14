@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Vikram❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<audio id="bgMusic" loop></audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+<div class="big-heart">
+<h2>Enter Passcode ❤️</h2>
+<p>Hint : Our bday 🎂</p>
+<input type="password" id="password">
+<p id="error"></p>
+</div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page pink-bg hearts-bg" id="page2">
+<h1>Will You Be My Forever Valentine? ❤️</h1>
+<button onclick="goToReady()">Yes 💖</button>
+<button id="noBtn">No 💔</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page challenge-bg" id="pageReady">
+<h2>Are You Ready For The Challenge? 😈</h2>
+<p>Wrong answers = Consequences 😜</p>
+<button onclick="startQuiz()">Yes I Am Ready 💪</button>
+</div>
+
+<!-- QUIZ -->
+<div class="page quiz-bg" id="pageQuiz">
+<h2 id="question"></h2>
+<div id="options"></div>
+</div>
+
+<!-- RESULT -->
+<div class="page score-bg" id="pageResult">
+<h2 id="resultText"></h2>
+<div id="punishmentBox"></div>
+<button onclick="goToMemories()">Our Memories ❤️</button>
+</div>
+
+<!-- MEMORIES -->
+<div class="page white-bg" id="pageMemories">
+<h2>Our Beautiful Memories 📅</h2>
+<div id="dateButtons"></div>
+<img id="memoryImage">
+<button onclick="startFamily()">Next</button>
+</div>
+
+<!-- FAMILY -->
+<div class="page fade-page white-bg" id="pageFamily">
+<h2>Family Memories 👨‍👩‍👧</h2>
+<img id="familyImg">
+</div>
+
+<!-- FUNNY -->
+<div class="page fade-page white-bg" id="pageFunny">
+<h2>Funny Moments 🤣</h2>
+<img id="funnyImg">
+</div>
+
+<!-- FINAL -->
+<div class="page final-bg" id="pageFinal">
+<h1 class="topTitle">Happy Valentine’s Day Vikram❤️</h1>
+
+<div class="finalContainer">
+<div class="left"><p id="finalLeft"></p></div>
+<div class="right">
+<p id="finalRight"></p>
+<h3 id="countdown"></h3>
+</div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
